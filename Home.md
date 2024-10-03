@@ -3,3 +3,6 @@ This book is dedicated to exploring and explaining time series event detection i
 Authors: Eduardo Ogasawara, Rebecca Salles, Fabio Porto, Esther Pacitti
 
 Available at Springer: [https://link.springer.com/book/9783031759406](https://link.springer.com/book/9783031759406)
+
+Examples: 
+[Seattle Temperature Time Series](https://github.com/eogasawara/TSED/wiki/Seattle-Temperature)
