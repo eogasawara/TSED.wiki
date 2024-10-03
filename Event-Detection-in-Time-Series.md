@@ -5,4 +5,7 @@ Authors: Eduardo Ogasawara, Rebecca Salles, Fabio Porto, Esther Pacitti
 Available at Springer: [https://link.springer.com/book/9783031759406](https://link.springer.com/book/9783031759406)
 
 Examples: 
+
+[Code examples of the book](https://github.com/eogasawara/TSED)
+
 [Seattle Temperature Time Series](https://github.com/eogasawara/TSED/wiki/Seattle-Temperature)
